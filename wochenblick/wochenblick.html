@@ -247,7 +247,7 @@ var SRC=[["1 · Rentenreform",[["ZDFheute","zdfheute.de"],["cash-online","cash-o
 ["4 · ESA-Astronautenflüge",[["news.at: Eigene Astronautenmission 2036","news.at"],["news.at: ESA will selbst Astronauten ins All bringen","news.at"]]]];
 (function(){var h='<h2>Quellen</h2><div class="sb">Nachrichten, Fotos und Daten, Stand 7. Dezember 2026</div><div class="cols">';
 SRC.forEach(function(c,ti){h+='<div class="col"><h3>'+esc(c[0])+'</h3>';c[1].forEach(function(i){h+='<p>'+esc(i[0])+'<span>'+esc(i[1])+'</span></p>';});h+='<h4>Fotos · Wikimedia Commons</h4>';TOPICS[ti].photos.forEach(function(ph){h+='<p class="pf">'+esc(ph.file)+'<span>'+esc(ph.credit.split(' · ').slice(2).join(' · '))+'</span></p>';});h+='</div>';});
-h+='</div><div class="foot">Lizenz und Urheber je Foto: Dateiseite auf commons.wikimedia.org · Alle Links mit Titel und Prüfstand: QUELLEN.md<br>Weltkugel: Natural Earth (gemeinfrei), Punktraster aus world-atlas</div>';
+h+='</div><div class="foot">Lizenz und Urheber je Foto: Dateiseite auf commons.wikimedia.org · Alle Links: Quellenverzeichnis (PDF)<br>Weltkugel: Natural Earth (gemeinfrei), Punktraster aus world-atlas</div>';
 document.getElementById('src').innerHTML=h;})();
 
 /* ---------- Skalierung ---------- */
