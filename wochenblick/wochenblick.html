@@ -126,9 +126,8 @@ body:hover #fs{opacity:.7}
       <div class="word" aria-label="wochenblick"></div>
       <div class="bar"></div>
       <div class="sub1">Wochenrückblick</div>
-      <div class="sub2">30. November bis 7. Dezember 2026 · Vier Themen, zwei im Fokus</div>
+      <div class="sub2">30. November bis 7. Dezember 2026</div>
     </div>
-    <div class="hint">KLICK · LEERTASTE · → WEITER &nbsp;&nbsp; ← ZURÜCK &nbsp;&nbsp; F VOLLBILD</div>
   </div>
   <div id="end">
     <div class="big">
@@ -221,7 +220,7 @@ function apply(){
       document.getElementById('ovP').textContent=(FOCUS[s.i]?'Fokusthema':'Kurzthema')+' · Thema '+(s.i+1)+' von 4';
     }else{
       document.getElementById('ovH').textContent='Das war die Woche';
-      document.getElementById('ovP').textContent='Vier Themen, zwei im Fokus';
+      document.getElementById('ovP').textContent='';
     }
     cards.forEach(function(c){c.querySelectorAll('.ph').forEach(function(x,k){x.classList.toggle('on',k===0);});});
   }
